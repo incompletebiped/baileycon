@@ -1,5 +1,7 @@
 # BaileyCon — Third Annual
 
+![The BaileyCon homepage](docs/media/cover.png)
+
 Site for BaileyCon, a private board-game convention at Knight Watch Games
 (San Antonio, TX), doubling as Bailey's 40th birthday. Built with
 [Astro](https://astro.build), deployed as a static site to GitHub Pages.
